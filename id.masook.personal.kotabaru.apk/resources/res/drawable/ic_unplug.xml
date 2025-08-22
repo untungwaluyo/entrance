@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:aapt="http://schemas.android.com/aapt" android:height="177.27dp" android:width="246.11dp" android:viewportWidth="246.11" android:viewportHeight="177.27">
+    <path android:fillColor="@drawable/$ic_unplug__0" android:pathData="M33.88,16.18L93.41,16.18A17.42,17.42 0,0 1,110.82 33.6v99.96a17.42,17.42 0,0 1,-17.42 17.42L33.88,150.98A17.42,17.42 0,0 1,16.47 133.56L16.47,33.6A17.41,17.41 0,0 1,33.88 16.18Z"/>
+    <path android:fillColor="@drawable/$ic_unplug__1" android:pathData="M84.22,101.05 L40.47,150.98L25.65,150.98a9.19,9.19 0,0 1,-9.19 -9.19L16.47,106.38l25.1,-38.33Z"/>
+    <path android:fillColor="@drawable/$ic_unplug__2" android:pathData="M36.65,83.58h0a26.99,26.99 0,0 0,13.5 23.38h0a26.99,26.99 0,0 0,27 0h0a26.99,26.99 0,0 0,13.5 -23.38h0a26.99,26.99 0,0 0,-13.5 -23.38h0a27,27 0,0 0,-27 0h0A26.99,26.99 0,0 0,36.65 83.58Z"/>
+    <path android:fillColor="@drawable/$ic_unplug__3" android:pathData="M79.7,83.58a4.52,4.52 0,1 1,-4.52 -4.52A4.52,4.52 0,0 1,79.7 83.58Z"/>
+    <path android:fillColor="@drawable/$ic_unplug__4" android:pathData="M56.64,83.58a4.52,4.52 0,1 1,-4.52 -4.52A4.52,4.52 0,0 1,56.64 83.58Z"/>
+    <path android:fillColor="@drawable/$ic_unplug__5" android:pathData="M120.67,165.49L91.48,165.49a4.53,4.53 0,0 1,-4.52 -4.52h0a4.53,4.53 0,0 1,4.52 -4.52L120.67,156.45a4.53,4.53 0,0 1,4.52 4.52h0A4.53,4.53 0,0 1,120.67 165.49Z"/>
+    <path android:fillColor="@drawable/$ic_unplug__6" android:pathData="M120.67,141.38L91.48,141.38a4.53,4.53 0,0 1,-4.52 -4.52h0a4.53,4.53 0,0 1,4.52 -4.52L120.67,132.34a4.53,4.53 0,0 1,4.52 4.52h0A4.53,4.53 0,0 1,120.67 141.38Z"/>
+    <path android:fillColor="@drawable/$ic_unplug__7" android:pathData="M168.47,120.72v56.55L118.45,177.27L118.45,177.19a6.96,6.96 0,0 1,-1 0.07c-7.68,0 -13.9,-12.66 -13.9,-28.28s6.22,-28.27 13.9,-28.27a7.03,7.03 0,0 1,1 0.07h0.01Z"/>
+    <path android:fillColor="@drawable/$ic_unplug__8" android:pathData="M182.37,148.99c0,15.62 -6.22,28.27 -13.9,28.27s-13.9,-12.66 -13.9,-28.27 6.22,-28.27 13.9,-28.27S182.37,133.38 182.37,148.99Z"/>
+    <path android:fillColor="@drawable/$ic_unplug__9" android:pathData="M176.93,158.6l-10.4,18.39c-4.04,-1.15 -7.52,-5.83 -9.67,-12.46l13.03,-21.98Z"/>
+    <path android:fillColor="@drawable/$ic_unplug__10" android:pathData="M174.76,139.89c11.85,0.83 55.94,0.39 61.17,-43.72a5.07,5.07 0,0 1,5.05 -4.46h0a5.09,5.09 0,0 1,5.09 4.89c0.55,14.82 -3.63,58.44 -71.32,61.99a5.14,5.14 0,0 1,-4.76 -2.65l-2.36,-4.26a5.14,5.14 0,0 1,-0.01 -4.95l2.28,-4.17A5.14,5.14 0,0 1,174.76 139.89Z"/>
+    <path android:fillColor="@drawable/$ic_unplug__11" android:pathData="M118.45,177.27v-0.07a6.96,6.96 0,0 1,-1 0.07c-4.65,0 -8.77,-4.64 -11.29,-11.78h51.02c2.52,7.14 6.64,11.78 11.29,11.78Z"/>
+    <path android:fillColor="@drawable/$ic_unplug__12" android:pathData="M183.67,123.78h0a7.39,7.39 0,0 0,-7.39 -7.39h0a7.39,7.39 0,0 0,7.39 -7.39h0a7.39,7.39 0,0 0,7.39 7.39h0A7.39,7.39 0,0 0,183.67 123.78Z"/>
+    <path android:fillColor="@drawable/$ic_unplug__13" android:pathData="M198.48,112.29h0a3.28,3.28 0,0 0,-3.28 -3.28h0a3.28,3.28 0,0 0,3.28 -3.28h0a3.28,3.28 0,0 0,3.28 3.28h0A3.28,3.28 0,0 0,198.48 112.29Z"/>
+    <path android:fillColor="@drawable/$ic_unplug__14" android:pathData="M12.76,20.16h0a7.39,7.39 0,0 0,-7.39 -7.39h0a7.39,7.39 0,0 0,7.39 -7.39h0a7.39,7.39 0,0 0,7.39 7.39h0A7.39,7.39 0,0 0,12.76 20.16Z"/>
+    <path android:fillColor="@drawable/$ic_unplug__15" android:pathData="M3.28,6.56h0A3.28,3.28 0,0 0,-0 3.28h0a3.28,3.28 0,0 0,3.28 -3.28h0a3.28,3.28 0,0 0,3.28 3.28h0A3.28,3.28 0,0 0,3.28 6.56Z"/>
+</vector>

@@ -1,0 +1,8 @@
+package com.facetec.sdk;
+
+enum da {
+    LIGHTING_AND_NEUTRAL_EXPRESSION,
+    LIGHTING_ONLY,
+    NEUTRAL_EXPRESSION_ONLY,
+    BLURRY_ONLY
+}

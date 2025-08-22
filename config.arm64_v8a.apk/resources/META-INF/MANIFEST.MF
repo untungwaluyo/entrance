@@ -1,0 +1,32 @@
+Manifest-Version: 1.0
+
+Name: AndroidManifest.xml
+SHA1-Digest: tJV8AMNCazQW3CnblU0lc/I0PK8=
+
+Name: lib/arm64-v8a/libPhoenixAndroid.so
+SHA1-Digest: CIhuOwGlAQACKJkRdSj2h5XiM0A=
+
+Name: lib/arm64-v8a/libandroidx.graphics.path.so
+SHA1-Digest: 18F/y0SzCm7+idQ2qhAqvlLgCKY=
+
+Name: lib/arm64-v8a/libdatastore_shared_counter.so
+SHA1-Digest: CV4WlQQMDBlkJLNYR0xKgZjKOsk=
+
+Name: lib/arm64-v8a/libdca1.so
+SHA1-Digest: tcbCPr8wLoT92e/NiG3TgtYGwJ8=
+
+Name: lib/arm64-v8a/libnative-lib.so
+SHA1-Digest: 5GVN+xlNbg8z4ub/uCrdQMpCOek=
+
+Name: lib/arm64-v8a/libsentry-android.so
+SHA1-Digest: eLyb2CC3O8P2qeh9+IPpyJ6mSxM=
+
+Name: lib/arm64-v8a/libsentry.so
+SHA1-Digest: o5HRm3MOYCmJcoBCReZOINe6oxY=
+
+Name: lib/arm64-v8a/libtoolChecker.so
+SHA1-Digest: UI20TH8CXzUMLN5X5qiCltiR8DU=
+
+Name: stamp-cert-sha256
+SHA1-Digest: 5vTkm69vqAbusD/fho7oWwc7j+I=
+

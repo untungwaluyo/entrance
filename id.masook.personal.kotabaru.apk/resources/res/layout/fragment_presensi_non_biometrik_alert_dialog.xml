@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:custom="http://schemas.android.com/apk/res/me.rishabhkhanna.customtogglebutton" xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:aapt="http://schemas.android.com/aapt" android:orientation="vertical" android:padding="24dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+    <LinearLayout android:orientation="vertical" android:background="@drawable/bg_white" android:padding="24dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <com.airbnb.lottie.LottieAnimationView android:layout_gravity="center" android:layout_width="match_parent" android:layout_height="200dp" app:lottie_autoPlay="true" app:lottie_loop="true" app:lottie_rawRes="@raw/loading_state"/>
+        <TextView android:textSize="16dp" android:textStyle="bold" android:textColor="@color/colorBlack" android:id="@+id/tvTitle" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Layanan Sedang Padat, mohon kesediaannya menunggu…" android:textAlignment="center"/>
+        <TextView android:textSize="14dp" android:id="@+id/tvBody1" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:text="Saat ini antrean presensi Masook edisi Gratis (Free) sedang tinggi, sehingga respons lebih lambat dari biasanya. Mohon tunggu beberapa saat dan coba kembali." android:lineSpacingExtra="2dp" android:textAlignment="center"/>
+        <TextView android:textSize="14dp" android:id="@+id/tvBody2" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:layout_marginBottom="4dp" android:text="Untuk performa yang lebih cepat dan stabil, pertimbangkan beralih ke Edisi Premium." android:lineSpacingExtra="2dp" android:textAlignment="center"/>
+    </LinearLayout>
+</LinearLayout>

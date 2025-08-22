@@ -1,0 +1,107 @@
+package G5;
+
+import android.support.v4.media.session.h;
+import java.util.HashMap;
+
+public abstract class i {
+
+    /* renamed from: a  reason: collision with root package name */
+    public static final HashMap f1497a;
+
+    static {
+        HashMap hashMap = new HashMap();
+        f1497a = hashMap;
+        h.t(15792383, hashMap, "aliceblue", 16444375, "antiquewhite");
+        hashMap.put("aqua", 65535);
+        hashMap.put("aquamarine", 8388564);
+        h.t(15794175, hashMap, "azure", 16119260, "beige");
+        h.t(16770244, hashMap, "bisque", 0, "black");
+        h.t(16772045, hashMap, "blanchedalmond", 255, "blue");
+        h.t(9055202, hashMap, "blueviolet", 10824234, "brown");
+        h.t(14596231, hashMap, "burlywood", 6266528, "cadetblue");
+        h.t(8388352, hashMap, "chartreuse", 13789470, "chocolate");
+        h.t(16744272, hashMap, "coral", 6591981, "cornflowerblue");
+        h.t(16775388, hashMap, "cornsilk", 14423100, "crimson");
+        hashMap.put("cyan", 65535);
+        hashMap.put("darkblue", 139);
+        h.t(35723, hashMap, "darkcyan", 12092939, "darkgoldenrod");
+        hashMap.put("darkgray", 11119017);
+        hashMap.put("darkgreen", 25600);
+        hashMap.put("darkgrey", 11119017);
+        hashMap.put("darkkhaki", 12433259);
+        h.t(9109643, hashMap, "darkmagenta", 5597999, "darkolivegreen");
+        h.t(16747520, hashMap, "darkorange", 10040012, "darkorchid");
+        h.t(9109504, hashMap, "darkred", 15308410, "darksalmon");
+        h.t(9419919, hashMap, "darkseagreen", 4734347, "darkslateblue");
+        hashMap.put("darkslategray", 3100495);
+        hashMap.put("darkslategrey", 3100495);
+        hashMap.put("darkturquoise", 52945);
+        hashMap.put("darkviolet", 9699539);
+        h.t(16716947, hashMap, "deeppink", 49151, "deepskyblue");
+        hashMap.put("dimgray", 6908265);
+        hashMap.put("dimgrey", 6908265);
+        hashMap.put("dodgerblue", 2003199);
+        hashMap.put("firebrick", 11674146);
+        h.t(16775920, hashMap, "floralwhite", 2263842, "forestgreen");
+        hashMap.put("fuchsia", 16711935);
+        hashMap.put("gainsboro", 14474460);
+        h.t(16316671, hashMap, "ghostwhite", 16766720, "gold");
+        hashMap.put("goldenrod", 14329120);
+        hashMap.put("gray", 8421504);
+        h.t(32768, hashMap, "green", 11403055, "greenyellow");
+        hashMap.put("grey", 8421504);
+        hashMap.put("honeydew", 15794160);
+        h.t(16738740, hashMap, "hotpink", 13458524, "indianred");
+        h.t(4915330, hashMap, "indigo", 16777200, "ivory");
+        h.t(15787660, hashMap, "khaki", 15132410, "lavender");
+        h.t(16773365, hashMap, "lavenderblush", 8190976, "lawngreen");
+        h.t(16775885, hashMap, "lemonchiffon", 11393254, "lightblue");
+        h.t(15761536, hashMap, "lightcoral", 14745599, "lightcyan");
+        hashMap.put("lightgoldenrodyellow", 16448210);
+        hashMap.put("lightgray", 13882323);
+        hashMap.put("lightgreen", 9498256);
+        hashMap.put("lightgrey", 13882323);
+        h.t(16758465, hashMap, "lightpink", 16752762, "lightsalmon");
+        h.t(2142890, hashMap, "lightseagreen", 8900346, "lightskyblue");
+        hashMap.put("lightslategray", 7833753);
+        hashMap.put("lightslategrey", 7833753);
+        hashMap.put("lightsteelblue", 11584734);
+        hashMap.put("lightyellow", 16777184);
+        h.t(65280, hashMap, "lime", 3329330, "limegreen");
+        hashMap.put("linen", 16445670);
+        hashMap.put("magenta", 16711935);
+        h.t(8388608, hashMap, "maroon", 6737322, "mediumaquamarine");
+        h.t(205, hashMap, "mediumblue", 12211667, "mediumorchid");
+        h.t(9662683, hashMap, "mediumpurple", 3978097, "mediumseagreen");
+        h.t(8087790, hashMap, "mediumslateblue", 64154, "mediumspringgreen");
+        h.t(4772300, hashMap, "mediumturquoise", 13047173, "mediumvioletred");
+        h.t(1644912, hashMap, "midnightblue", 16121850, "mintcream");
+        h.t(16770273, hashMap, "mistyrose", 16770229, "moccasin");
+        h.t(16768685, hashMap, "navajowhite", 128, "navy");
+        h.t(16643558, hashMap, "oldlace", 8421376, "olive");
+        h.t(7048739, hashMap, "olivedrab", 16753920, "orange");
+        h.t(16729344, hashMap, "orangered", 14315734, "orchid");
+        h.t(15657130, hashMap, "palegoldenrod", 10025880, "palegreen");
+        h.t(11529966, hashMap, "paleturquoise", 14381203, "palevioletred");
+        h.t(16773077, hashMap, "papayawhip", 16767673, "peachpuff");
+        h.t(13468991, hashMap, "peru", 16761035, "pink");
+        h.t(14524637, hashMap, "plum", 11591910, "powderblue");
+        h.t(8388736, hashMap, "purple", 16711680, "red");
+        h.t(12357519, hashMap, "rosybrown", 4286945, "royalblue");
+        h.t(9127187, hashMap, "saddlebrown", 16416882, "salmon");
+        h.t(16032864, hashMap, "sandybrown", 3050327, "seagreen");
+        h.t(16774638, hashMap, "seashell", 10506797, "sienna");
+        h.t(12632256, hashMap, "silver", 8900331, "skyblue");
+        hashMap.put("slateblue", 6970061);
+        hashMap.put("slategray", 7372944);
+        hashMap.put("slategrey", 7372944);
+        hashMap.put("snow", 16775930);
+        h.t(65407, hashMap, "springgreen", 4620980, "steelblue");
+        h.t(13808780, hashMap, "tan", 32896, "teal");
+        h.t(14204888, hashMap, "thistle", 16737095, "tomato");
+        h.t(4251856, hashMap, "turquoise", 15631086, "violet");
+        h.t(16113331, hashMap, "wheat", 16777215, "white");
+        h.t(16119285, hashMap, "whitesmoke", 16776960, "yellow");
+        hashMap.put("yellowgreen", 10145074);
+    }
+}

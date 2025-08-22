@@ -1,0 +1,56 @@
+package androidx.appcompat.widget;
+
+import android.net.Uri;
+import android.text.TextUtils;
+import android.view.KeyEvent;
+import android.view.View;
+import androidx.appcompat.widget.SearchView;
+
+public final class b implements View.OnKeyListener {
+
+    /* renamed from: a  reason: collision with root package name */
+    public final /* synthetic */ SearchView f7153a;
+
+    public b(SearchView searchView) {
+        this.f7153a = searchView;
+    }
+
+    public final boolean onKey(View view, int i6, KeyEvent keyEvent) {
+        int i9;
+        SearchView searchView = this.f7153a;
+        if (searchView.f7049s0 == null) {
+            return false;
+        }
+        SearchView.SearchAutoComplete searchAutoComplete = searchView.f7042p;
+        if (!searchAutoComplete.isPopupShowing() || searchAutoComplete.getListSelection() == -1) {
+            if (TextUtils.getTrimmedLength(searchAutoComplete.getText()) == 0 || !keyEvent.hasNoModifiers() || keyEvent.getAction() != 1 || i6 != 66) {
+                return false;
+            }
+            view.cancelLongPress();
+            searchView.getContext().startActivity(searchView.l("android.intent.action.SEARCH", (Uri) null, (String) null, searchAutoComplete.getText().toString()));
+            return true;
+        } else if (searchView.f7049s0 == null || searchView.f7035P == null || keyEvent.getAction() != 0 || !keyEvent.hasNoModifiers()) {
+            return false;
+        } else {
+            if (i6 == 66 || i6 == 84 || i6 == 61) {
+                searchView.p(searchAutoComplete.getListSelection());
+            } else if (i6 == 21 || i6 == 22) {
+                if (i6 == 21) {
+                    i9 = 0;
+                } else {
+                    i9 = searchAutoComplete.length();
+                }
+                searchAutoComplete.setSelection(i9);
+                searchAutoComplete.setListSelection(0);
+                searchAutoComplete.clearListSelection();
+                searchAutoComplete.a();
+            } else if (i6 != 19) {
+                return false;
+            } else {
+                searchAutoComplete.getListSelection();
+                return false;
+            }
+            return true;
+        }
+    }
+}

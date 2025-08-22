@@ -1,0 +1,35 @@
+Signature-Version: 1.0
+Created-By: 1.0 (Android)
+SHA1-Digest-Manifest: iWBn4ODoKI5zCt3G1UJkzBItshU=
+X-Android-APK-Signed: 2, 3
+
+Name: AndroidManifest.xml
+SHA1-Digest: wc1m/Er+Zr1Oj0huN57b8+INyhQ=
+
+Name: lib/arm64-v8a/libPhoenixAndroid.so
+SHA1-Digest: esTxhpEdnJSNrSk2wZw3+EMp4HQ=
+
+Name: lib/arm64-v8a/libandroidx.graphics.path.so
+SHA1-Digest: qdPELWZ8G0EiUHhBZOMomwUjY54=
+
+Name: lib/arm64-v8a/libdatastore_shared_counter.so
+SHA1-Digest: 2QroeYLrBWw5bbYB9vLjZMnYZKg=
+
+Name: lib/arm64-v8a/libdca1.so
+SHA1-Digest: kx5jV+8E4Ykkxo0KYAzfgSygqtA=
+
+Name: lib/arm64-v8a/libnative-lib.so
+SHA1-Digest: T0Zx4+r6k0q3WQckQVBnU74fZOg=
+
+Name: lib/arm64-v8a/libsentry-android.so
+SHA1-Digest: BbOqyaW0caEFZPAsziza4byB3IE=
+
+Name: lib/arm64-v8a/libsentry.so
+SHA1-Digest: SpoDnwyxSe0Q/4dvWlKl7baCkWo=
+
+Name: lib/arm64-v8a/libtoolChecker.so
+SHA1-Digest: jWgdCgzt2VjfjoTgrPUbHTjY35M=
+
+Name: stamp-cert-sha256
+SHA1-Digest: Bs40BvDZ1xrbgQrPTD2x5w/NfHQ=
+

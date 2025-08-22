@@ -1,0 +1,17 @@
+package com.google.android.gms.internal.measurement;
+
+import S3.d;
+import S3.g;
+
+public final class S3 implements d {
+
+    /* renamed from: b  reason: collision with root package name */
+    public static final S3 f13342b = new S3();
+
+    /* renamed from: a  reason: collision with root package name */
+    public final g f13343a = new g(new Object());
+
+    public final Object get() {
+        return (T3) this.f13343a.f5284a;
+    }
+}

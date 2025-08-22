@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:custom="http://schemas.android.com/apk/res/me.rishabhkhanna.customtogglebutton" xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:aapt="http://schemas.android.com/aapt">
+    <group android:id="@+id/menu_top">
+        <item android:icon="@drawable/ic_swap_horizontal" android:id="@+id/switch_organisasi" android:title="Instansi JAGR"/>
+    </group>
+    <group android:id="@+id/menu_bottom" android:checkableBehavior="none">
+        <item android:icon="@drawable/ic_reload_alert_black" android:id="@+id/sinkron_data" android:title="Sinkronkan Data"/>
+    </group>
+    <group android:id="@+id/menu_prefrensi" android:checkableBehavior="none">
+        <item android:icon="@drawable/ic_prefrensi" android:id="@+id/btn_prefrensi" android:title="Pengaturan"/>
+    </group>
+    <group android:id="@+id/menu_guide" android:checkableBehavior="none">
+        <item android:icon="@drawable/ic_baseline_help_outline" android:id="@+id/btn_show_guide" android:title="Halaman Bantuan"/>
+    </group>
+    <group android:id="@+id/menu_grup_telegram" android:checkableBehavior="none">
+        <item android:icon="@drawable/ic_chat_admin" android:id="@+id/btnGrupTelegram" android:title="Tanya Admin "/>
+    </group>
+</menu>
